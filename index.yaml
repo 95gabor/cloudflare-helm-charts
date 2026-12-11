@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   cloudflare-tunnel:
   - apiVersion: v2
+    appVersion: 2026.12.0
+    created: "2026-12-11T07:50:31.921171047Z"
+    description: Creation of a cloudflared deployment - a reverse tunnel for an environment
+    digest: 58f861b0a8d5da96bc18bfe0444ad78d1164c968899eae41717f1d2e93435c14
+    icon: https://developers.cloudflare.com/cloudflare-one/favicon-32x32.png
+    name: cloudflare-tunnel
+    type: application
+    urls:
+    - https://github.com/95gabor/cloudflare-helm-charts/releases/download/cloudflare-tunnel-0.4.1/cloudflare-tunnel-0.4.1.tgz
+    version: 0.4.1
+  - apiVersion: v2
     appVersion: 2026.11.2
     created: "2026-11-27T11:50:53.203025202Z"
     description: Creation of a cloudflared deployment - a reverse tunnel for an environment
@@ -371,4 +382,4 @@ entries:
     urls:
     - https://github.com/95gabor/cloudflare-helm-charts/releases/download/cloudflare-tunnel-remote-0.1.2/cloudflare-tunnel-remote-0.1.2.tgz
     version: 0.1.2
-generated: "2026-11-27T11:51:15.031186015Z"
+generated: "2026-12-11T07:50:31.921239521Z"
