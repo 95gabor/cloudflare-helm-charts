@@ -58,6 +58,18 @@ entries:
     version: 0.3.0
   cloudflare-tunnel-remote:
   - apiVersion: v2
+    appVersion: 2026.12.2
+    created: "2026-12-21T19:47:58.456409653Z"
+    description: Deployment of a remotely managed tunnel that has already been provisioned
+      in Cloudflare
+    digest: 5018277fd236715f2937a0eebd82e0175d3aa8f24d1c840999c9bb6bcf4f4103
+    icon: https://developers.cloudflare.com/cloudflare-one/favicon-32x32.png
+    name: cloudflare-tunnel-remote
+    type: application
+    urls:
+    - https://github.com/95gabor/cloudflare-helm-charts/releases/download/cloudflare-tunnel-remote-0.2.19/cloudflare-tunnel-remote-0.2.19.tgz
+    version: 0.2.19
+  - apiVersion: v2
     appVersion: 2026.12.1
     created: "2026-12-17T08:52:33.122056148Z"
     description: Deployment of a remotely managed tunnel that has already been provisioned
@@ -405,4 +417,4 @@ entries:
     urls:
     - https://github.com/95gabor/cloudflare-helm-charts/releases/download/cloudflare-tunnel-remote-0.1.2/cloudflare-tunnel-remote-0.1.2.tgz
     version: 0.1.2
-generated: "2026-12-17T08:52:33.122213826Z"
+generated: "2026-12-21T19:47:58.456587244Z"
